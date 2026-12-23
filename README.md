@@ -119,7 +119,7 @@ docker run -d \
   --restart unless-stopped \
   -e API_URL="https://5229138bd58d33e0-1-5000.papa.r.killercoda.com" \
   -p 3000:80 \
-  gauravhalnawar123/my-webapp-frontend:$IMAGE_TAG
+  poojadaingade123/my-webapp-frontend:$IMAGE_TAG
 ```
 
 For AWS EC2:
@@ -133,7 +133,7 @@ docker run -d \
   --restart unless-stopped \
   -e API_URL="http://YOUR_EC2_PUBLIC_IP:5000" \
   -p 3000:80 \
-  gauravhalnawar123/my-webapp-frontend:$IMAGE_TAG
+  poojadaingade123/my-webapp-frontend:$IMAGE_TAG
 ```
 
 ## 8. Verify Running Containers
