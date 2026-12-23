@@ -1,5 +1,10 @@
 # Docker Image Deployment Using Docker Hub
 
+## Architecture Diagram
+
+<img width="1536" height="1024" alt="3tier" src="https://github.com/user-attachments/assets/d04db2bf-1307-41f1-aa68-973eed391c91" />
+
+
 ## 1. Create Docker Network
 
 ```bash
